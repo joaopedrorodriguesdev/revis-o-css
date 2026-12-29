@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .orange-box {
+      border-radius: 3px;
+      background-color: orangered;
+      color: black;
+      padding: 8px;
+      box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.288);
+    }
+
+    .outline {
+      border-color: black;
+      border-width: thin;
+      border-style: solid;
+    }
+
+    .container-box {
+      height: 200px;
+      width: 200px;
+      border-style: solid;
+      border-width: thin;
+      border-color: black;
+    }
+
+    .p-relative {
+      position: relative;
+      top: 10px;
+      left: 5px;
+    }
+    .p-fixed {
+      position: fixed;
+      right: 10px;
+      top: 50vh;
+    }
+    .p-absolute {
+      position: absolute;
+      bottom: 2px;
+      right: 2px;
+    }
+  </style>
+</head>
+<body>
+  <p>Este é um elemento estático</p>
+  <p>Este é um elemento <span class="outline"><span class="p-relative orange-box">relativo</span></span> wow :O</p>
+  <span class="p-fixed orange-box">Fixo</span>
+  <br>
+  <div class="container-box p-relative">
+    <span class="outline" style="padding: 0px 10px;"><span class="p-absolute orange-box">Absoluto</span></span>
+  </div>
+</body>
+</html>
