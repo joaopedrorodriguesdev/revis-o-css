@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    .btn-toggle-sidebar {
+      color: white;
+      background: linear-gradient(to bottom, rgb(40, 40, 255), rgb(142, 142, 255));
+      padding: 10px;
+      font-size: 1rem;
+      border-color: rgb(0, 0, 99);
+      border-style: ridge;
+    }
+
+    .btn-toggle-sidebar:active {
+      transform: scale(0.97,0.97);
+      background: linear-gradient(to bottom, rgb(33, 33, 214), rgb(111, 111, 199));
+    }
+
+    .sidebar {
+      top: 0;
+      left: -300px;
+      position: fixed;
+      height: 100vh;
+      width: 300px;
+      border-style: inset;
+      border-color: rgb(0, 0, 99);
+      background: linear-gradient(to bottom, rgb(40, 40, 255), rgb(142, 142, 255));
+    }
+
+    @keyframes animacaoSideBar {
+      0% {
+        left: -300px;
+      }
+      100% {
+        left: 0px
+      }
+    }
+
+    .sidebar-after {
+      animation-name: animacaoSideBar;
+      animation-duration: 0.3s;
+      animation-timing-function: ease-out;
+      animation-iteration-count: 1;
+      left: 0px;
+    }
+
+    .arrochaProOutroLado {
+      display: flex;
+      justify-content: end;
+    }
+  </style>
+</head>
+<body>
+  <div class="arrochaProOutroLado">
+    <button class="btn-toggle-sidebar" id="btn-toggle-sidebar">
+      toggle sidebar
+    </button>
+  </div>
+  <nav class="sidebar" id="sidebar">
+    <a style="color:white;"href="#">LINK</a>
+  </nav>
+  <script>
+    const btnToggleSidebar = document.getElementById("btn-toggle-sidebar");
+    const sideBar = document.getElementById("sidebar");
+    btnToggleSidebar.addEventListener('click', () => {
+      if(sideBar.classList.contains("sidebar-after")) {
+        sideBar.classList.remove("sidebar-after");
+      } else {
+        sideBar.classList.add("sidebar-after");
+      }
+    });
+  </script>
+</body>
+</html>
