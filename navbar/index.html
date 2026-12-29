@@ -92,8 +92,14 @@
     button.innerHTML = "Show";
 
     button.addEventListener('click', () => {
-      if(responsiveNavbar.style.display === "flex") responsiveNavbar.style.display = "none";
-      else responsiveNavbar.style.display = "flex";
+      if(responsiveNavbar.style.display === "flex") {
+        responsiveNavbar.style.display = "none";
+        button.style.marginTop = "0px";
+      }
+      else {
+        responsiveNavbar.style.display = "flex";
+        button.style.marginTop = "7.5px";
+      }
     });
 
     navbar.appendChild(button);
