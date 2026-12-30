@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    a.ancora:link {
+      color: white;
+      background-color: red;
+    }
+    a.ancora:hover {
+      color: white;
+      background-color: blue;
+    }
+    a.ancora:active {
+      color: white;
+      background-color: purple;
+    }
+    a.ancora:visited {
+      color: black;
+      background-color: yellow;
+    }
+    input.form:focus {
+      background-color: gray;
+    }
+
+    .primeiro-filho p:first-child {
+      color: white;
+      background-color: black;
+    }
+  </style>
+</head>
+<body>
+  <h1>Pseudoclasses</h1>
+  <h2>Interativas</h2>
+  <a class="ancora" href="#">Link normal</a><br><br>
+  <a class="ancora" href="#">Link hover</a><br><br>
+  <a class="ancora" href="#">Link active</a><br><br>
+  <a class="ancora" href="https://www.google.com">Link visited</a><br><br>
+  <input type="text" class="form">
+  <h2>Estruturais</h2>
+  <div class="primeiro-filho">
+    <p>Sou o peimeiro filho de uma div :o</p>
+    <p>Eu não : (</p>
+  </div>
+  <p>Há outras, usar conforme for necessário</p>
+</body>
+</html>
