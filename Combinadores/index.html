@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    div.descendentes p{
+      background-color: red;
+      color: white;
+    }
+
+    div.filhos-direto > p {
+      background-color: yellow;
+    }
+
+    div.proximo-filho div + p {
+      background-color: green;
+      color: white;
+    }
+
+    div.filho-subsequente div ~ p {
+      background-color: blue;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <h1>Combinadores CSS</h1>
+  <h2>Operador de descendente (espaço em branco)</h2>
+  <code><pre>
+    div p {
+      estilos;
+    }
+  </pre></code>
+  <p>Seleciona todos os descendentes p de div, filhos, netos, etc...</p>
+
+  <h2>Operador de filho</h2>
+  <code><pre>
+    div > p {
+      estilos;
+    }
+  </pre></code>
+  <p>Seleciona todos os filhos diretos p de div</p>
+
+  <h2>Operador de próximo filho</h2>
+  <code><pre>
+    div + p {
+      estilos;
+    }
+  </pre></code>
+  <p>Seleciona o primeiro p irmão direto de div que compartilham o mesmo pai</p>
+
+  <h2>Operador de filho subsequente</h2>
+  <code><pre>
+    div ~ p {
+      estilos;
+    }
+  </pre></code>
+  <p>Seleciona todos os p irmão direto de div que compartilham o mesmo pai</p>
+
+  <h2>Exemplos</h2>
+  <h3>Descendentes</h3>
+  <div class="descendentes">
+    <p>abcdef</p>
+    <p>abcdef</p>
+    <p>abcdef</p>
+    <div>
+      <p>abcdef</p>
+      <p>abcdef</p>
+      <p>abcdef</p>
+    </div>
+    <p>abcdef</p>
+    <p>abcdef</p>
+    <div></div>
+    <p>abcdef</p>
+    <p>abcdef</p>
+    <div></div>
+    <p>abcdef</p>
+    <p>abcdef</p>
+    <div></div>
+    <p>abcdef</p>
+    <p>abcdef</p>
+    <div></div>
+  </div>
+
+  <h3>Filhos diretos</h3>
+  <div class="filhos-direto">
+    <p>abcdef</p>
+    <p>abcdef</p>
+    <p>abcdef</p>
+    <div>
+      <p>abcdef</p>
+      <p>abcdef</p>
+      <p>abcdef</p>
+    </div>
+    <p>abcdef</p>
+    <p>abcdef</p>
+    <div></div>
+    <p>abcdef</p>
+    <p>abcdef</p>
+    <div></div>
+    <p>abcdef</p>
+    <p>abcdef</p>
+    <div></div>
+    <p>abcdef</p>
+    <p>abcdef</p>
+    <div></div>
+  </div>
+
+  <h3>Próximo filho</h3>
+  <div class="proximo-filho">
+    <p>abcdef</p>
+    <p>abcdef</p>
+    <p>abcdef</p>
+    <div>
+      <p>abcdef</p>
+      <p>abcdef</p>
+      <p>abcdef</p>
+    </div>
+    <p>abcdef</p>
+    <p>abcdef</p>
+    <div></div>
+    <p>abcdef</p>
+    <p>abcdef</p>
+    <div></div>
+    <p>abcdef</p>
+    <p>abcdef</p>
+    <div></div>
+    <p>abcdef</p>
+    <p>abcdef</p>
+    <div></div>
+  </div>
+
+  <h3>Filho subsequente</h3>
+  <div class="filho-subsequente">
+    <p>abcdef</p>
+    <p>abcdef</p>
+    <p>abcdef</p>
+    <div>
+      <p>abcdef</p>
+      <p>abcdef</p>
+      <p>abcdef</p>
+    </div>
+    <p>abcdef</p>
+    <p>abcdef</p>
+    <div></div>
+    <p>abcdef</p>
+    <p>abcdef</p>
+    <div></div>
+    <p>abcdef</p>
+    <p>abcdef</p>
+    <div></div>
+    <p>abcdef</p>
+    <p>abcdef</p>
+    <div></div>
+  </div>
+</body>
+</html>
