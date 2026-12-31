@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    :root {
+      --vermelho: red;
+      --limao: lime;
+      --verde: green;
+      --roxo: purple;
+      --amarelo: yellow;
+      --azul: blue;
+      --laranja: orange;
+    }
+    div {
+      height: 50px;
+      width: 50px;
+    }
+    div[--pam^="legal"] {
+      background-color: var(--amarelo);
+    }
+    div[--pam$="legal"] {
+      background-color: var(--azul);
+    }
+    div[--pam*="abacaxi"] {
+      background-color: var(--laranja);
+    }
+    div[--jp] {
+      background-color: var(--vermelho);
+    }
+    div[--jp~="legal"] {
+      background-color: var(--limao);
+    }
+    div[--jp|="legal"] {
+      background-color: var(--roxo);
+    }
+    div[--jp="legal"] {
+      background-color: var(--verde);
+    }
+  </style>
+</head>
+<body>
+  <div --jp></div>
+  <div --jp="legal"></div>
+  <div --jp="ola legal ola"></div>
+  <div --jp="legal-"></div>
+  <div --pam="legalmassa"></div>
+  <div --pam="massalegal"></div>
+  <div --pam="massaabacaximassa"></div>
+</body>
+</html>
