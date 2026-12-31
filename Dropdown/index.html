@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .dropdown-btn {
+      width: 150px;
+      padding-top: 16px;
+      padding-bottom: 16px;
+      text-align: center;
+    }
+    .dropdown {
+      background-color: rgb(7, 143, 7);
+      color: white;
+      display: inline-block;
+    }
+    .dropdown-content {
+      display: none;
+    }
+    .dropdown-content ul {
+      list-style-type: none;
+      padding: 0;
+      margin: 0;
+      width: 150px;
+    }
+    .dropdown-content li {
+      text-align: left;
+      padding-top: 16px;
+      padding-bottom: 16px;
+      color: black;
+      background-color: white;
+      border-style: solid;
+      border-width: thin;
+      border-color: green;
+    }
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <div class="dropdown">
+    <div class="dropdown-btn">
+      Passa a mão em mim!
+    </div>
+    <div class="dropdown-content">
+      <ul>
+        <li>Link</li>
+        <li>Link</li>
+        <li>Link</li>
+        <li>Link</li>
+      </ul>
+    </div>
+  </div>
+</body>
+</html>
