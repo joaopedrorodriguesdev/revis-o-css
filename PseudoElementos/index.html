@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    .after::after {
+      content: "X";
+    }
+    .before::before {
+      content: "Y";
+    }
+    .marker ::marker {
+      color: red
+    }
+    #modal::backdrop {
+      background-color: red;
+    }
+    #fileForm::file-selector-button {
+      color: white;
+      background-color: black;
+      padding: 10px;
+      border-style: none;
+    }
+  </style>
+</head>
+<body>
+  <p class="after">Depois </p>
+  <p class="before"> Antes</p>
+  <ul class="marker">
+    <li>Item</li>
+    <li>Item</li>
+    <li>Item</li>
+    <li>Item</li>
+  </ul>
+
+  <button id="open">Abrir</button><br>
+  <dialog id="modal">
+    <button id="close">Fechar</button>
+  </dialog>
+
+  <input type="file" name="file" id="fileForm">
+
+  <script>
+    const modal = document.getElementById("modal");
+    const openModalBtn = document.getElementById("open");
+    const closeModalBtn = document.getElementById("close");
+
+    openModalBtn.addEventListener("click", () => {
+      modal.showModal();
+    });
+
+    closeModalBtn.addEventListener("click", () => {
+      modal.close();
+    });
+  </script>
+</body>
+</html>
