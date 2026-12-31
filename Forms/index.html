@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body {
+      background: url(https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fimages.alphacoders.com%2F500%2Fthumb-1920-500310.jpg&f=1&nofb=1&ipt=578cf1297985ce3622176c1f44b404d4654d79b38745fe3defbf3eb792d960f9&ipo=images);
+      background-size: 100vw;
+    }
+    * {
+      padding: 0;
+      margin: 0;
+      box-sizing: border-box;
+    }
+    body {
+      height: 100vh;
+      width: 100vw;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    form {
+      border-style: none;
+      border-radius: 8px;
+      background-color: rgba(173, 216, 230, 0.3);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      padding: 10px;
+      box-shadow: 0px 0px 5px rgba(0,0,0,0.75);
+    }
+    input[type="text"] {
+      width: 100%;
+      padding: 10px;
+      border-style: none;
+      border-radius: 5px;
+      background-color: rgba(255, 255, 255, 0.5);
+      color: rgb(95, 95, 95);
+      font-size: 1rem;
+      transition: 0.1s transform;
+    }
+    input[type="text"]::placeholder {
+      color: rgb(95, 95, 95);
+    }
+    input[type="text"]:focus {
+      outline: none;
+      transform: scale(1.005,1.005);
+    }
+    input[type="submit"] {
+      background-color: rgba(74, 77, 255, 0.5);
+      padding: 10px;
+      border-style: none;
+      border-radius: 5px;
+      font-size: 1rem;
+      color: white;
+      transition: 0.1s background-color;
+      transition: 0.1s transform;
+    }
+    input[type="submit"]:hover {
+      background-color: rgba(74, 77, 255, 0.6);
+    }
+    input[type="submit"]:active {
+      transform: scale(0.98,0.98);
+    }
+    .mt {
+      margin-top: 5px;
+    }
+  </style>
+</head>
+<body>
+  <form style="width: 700px">
+    <input type="text" name="" id="coolid" placeholder="Escreva aqui...">
+    <input type="submit" value="Enviar" class="mt">
+  </form>
+</body>
+</html>
